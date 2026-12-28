@@ -18,6 +18,11 @@ Zákon je tak typickým prechodným a „čistiacim“ predpisom: jeho cieľom j
 
 Príklad: Exekúcia, ktorej sa poverenie týkalo už v roku 2012, je starou exekúciou. Exekúcia, ktorú oprávnený navrhol 15. apríla 2017, starou exekúciou nie je, aj keď exekučný titul pochádza z roku 2010.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [32D/11/2022](https://obcan.justice.sk/content/public/item/9e2bfbbb-5efb-4e9c-8270-f19d3577ac08) — 14. 11. 2022, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-32D-11-2022.md)
+  > „Zo zákonodarcom zvolenej terminológie [napr. ukončenie exekučných konaní (samotný názov právneho predpisu, § 1 ods. 1, § 8 ZOUNEK); zastavenie exekúcie (napr. § 2, § 5 ods. 1 ZOUNEK); stará exekúcia (napr. § 3 ods. 2, § 6 ZOUNEK); opätovný návrh (§ 9 ZOUNEK)]; zo štruktúry a nadväznosti jednotlivých jeho ustanovení a v nich vyjadrenej regulácie tam opísaných situácií a v neposlednom rade aj z dôvodovej správy možno vyvodiť základný regulačný rámec a účel tohto zákona, ktorým je ukončenie vybraných exekučných konaní. Zákon č. 233/2019 Z. z. z pohľadu trvania tzv. „starej exekúcie“ nekalkuluje s jej prolongáciou, „prežitím“ alebo pokračovaním. Naopak jeho aplikácia (z pohľadu naplnenia účelu zákona) predpokladá jedine ukončenie starej exekúcie, po ktorom ukončení (v prípade splnenia podmienok uvedených v § 9 ZOUNEK) môže dôjsť k začatiu nového exekučného konania materiálne zakotveného v identickom exekučnom titule.“
+
 ### § 2 — Zastavenie starej exekúcie
 
 **Znenie predpisu:**
@@ -70,6 +75,11 @@ Výkladovou otázkou je vzťah písm. f) k § 3 ods. 2: fikcia nedostatku majetk
 
 Príklad: V starej exekúcii z roku 2014 exekútor za posledných 18 mesiacov vymohol zo zrážok spolu 22 eur. Hoci rozhodná doba uplynula, stará exekúcia sa podľa odseku 1 písm. a) nezastaví, pretože ide o výnimku podľa odseku 2 písm. f).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [32D/7/2022](https://obcan.justice.sk/content/public/item/6fd79ebc-7772-4e6b-8824-e3e44e52a0d5) — 26. 10. 2022, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-32D-7-2022.md)
+  > „Disciplinárny senát ďalej vyhodnotil skutočnosť, že disciplinárne obvinený vydal dňa 17. júna 2020 upovedomenie o zastavení starej exekúcie a výzvu na úhradu trov starej exekúcie sp. zn. EX 890/2000 hoci v tom čase ešte neuplynula rozhodná doba, ako postup rozporný s ustanovením § 2 ods. 1 písm. a) ZOUNEK.“
+
 ### § 3 — Rozhodná doba
 
 **Znenie predpisu:**
@@ -118,6 +128,14 @@ Rozdiel medzi odsekmi je praktický: pri odklade sa doba predlžuje o 12 mesiaco
 
 Príklad: Rozhodná doba by uplynula 1. februára 2020, ale súd v tom čase rozhoduje o schválení príklepu pri dražbe nehnuteľnosti; uznesenie nadobudne právoplatnosť 15. mája 2020. Rozhodná doba neuplynie skôr ako 15. mája 2021.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [31D/19/2022](https://obcan.justice.sk/content/public/item/db04d44a-af34-42fe-bc50-a5a7c7c98e57) — 29. 11. 2022, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-31D-19-2022.md)
+  > „Zároveň však podľa § 4 ods. 1 písm. c) zákona č. 233/2019 Z. z. platilo, že rozhodná doba neuplynie skôr ako 12 mesiacov od právoplatnosti rozhodnutia súdu, ak súd ku dňu, keď sa má stará exekúcia zastaviť, rozhoduje o odklade starej exekúcie a odklad starej exekúcie nepovolí.“
+  >
+  > „Keďže toto uznesenie nadobudlo právoplatnosť 20. januára 2020, podľa cit. § 4 ods. 1 písm. c) zákona č. 233/2019 Z. z. nemohla rozhodná doba uplynúť skôr než 20. januára 2021.“
+  *Poznámka:* Rozhodnutie cituje pravidlo ako § 4 ods. 1 písm. c); v aktuálnom znení je to isté pravidlo (nepovolenie odkladu) upravené v § 4 ods. 2 písm. c).
+
 ### § 5 — Upovedomenie o zastavení starej exekúcie
 
 **Znenie predpisu:**
@@ -158,6 +176,13 @@ Odsek 3 upravuje lehotu: exekútor zašle upovedomenie oprávnenému najneskôr 
 
 Odsek 4 je osobitným pravidlom pre zastavenie z konkurzného dôvodu podľa § 2 ods. 1 písm. d): ak bol konkurz zrušený z dôvodu, že tu neboli predpoklady na jeho vedenie, exekútor upovedomenie zruší. Tým sa koriguje fikcia zastavenia podľa § 2 ods. 1 písm. d) v prípadoch, keď sa konkurzný dôvod ukázal ako neopodstatnený.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [31D/19/2022](https://obcan.justice.sk/content/public/item/db04d44a-af34-42fe-bc50-a5a7c7c98e57) — 29. 11. 2022, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-31D-19-2022.md)
+  > „Zo žiadneho z citovaných ustanovení nevyplýva, že by sa nemali použiť alebo že by tam uvedené účinky nemali nastať len preto, že upovedomenie o zastavení starej exekúcie bolo vydané nesprávne. O tom, že upovedomenie o zastavení starej exekúcie nemôže súdny exekútor kedykoľvek zrušiť, svedčí aj ustanovenie § 5 ods. 4 zákona č. 233/2019 Z. z., ktoré výslovne ustanovuje jediný prípad, v ktorom tak súdny exekútor mohol urobiť.“
+- *NS SR* [4Obdo/24/2023](https://obcan.justice.sk/content/public/item/cefeb7ec-50dd-489b-bdfc-2027ab57153b) — 22. 8. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Obdo-24-2023.md)
+  > „Len na okraj dovolací súd dopĺňa, že podľa § 5 ods. 3 zákona č. 233/2019 Z. z., upovedomenie o zastavení starej exekúcie síce zasiela exekútor len oprávnenému (a to najneskôr do 120 dní od zastavenia starej exekúcie podľa tohto zákona; ak ide o starú exekúciu, ktorá sa zastavuje ku dňu účinnosti tohto zákona, upovedomenie o zastavení starej exekúcie zašle exekútor oprávnenému do 180 dní od nadobudnutia účinnosti tohto zákona), pričom povinnému alebo povinným sa nezasiela, avšak oznámenie ukončenia exekučného konania povinnému nemá opodstatnenie, pretože túto skutočnosť si môže povinný zistiť z centrálneho registra exekúcií bezplatne“
+
 ### § 6 — Trovy starej exekúcie a výzva na úhradu trov starej exekúcie
 
 **Znenie predpisu:**
@@ -188,6 +213,13 @@ Odsek 4 je sankčný a ochranný: exekútor nemá nárok na paušálne trovy, ak
 
 Príklad: Exekútor, platiteľ DPH, zašle upovedomenie s výzvou na úhradu paušálnych trov v lehote. Oprávnený ich do 60 dní od ukončenia konania neuhradí; exekútor môže na základe upovedomenia ako exekučného titulu podať návrh na vykonanie exekúcie bez potvrdenia vykonateľnosti.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [31D/19/2022](https://obcan.justice.sk/content/public/item/db04d44a-af34-42fe-bc50-a5a7c7c98e57) — 29. 11. 2022, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-31D-19-2022.md)
+  > „Podľa § 6 ods. 1 zákona č. 233/2019 Z. z. však trovy starej exekúcie mohli pozostávať len z trov, ktoré si exekútor pred jej zastavením oprávnene ponechal z prijatého alebo vymoženého plnenia, a paušálnych trov vo výške 35 €. Na úhradu iných než týchto trov exekútor nemal nárok. Pokiaľ si teda disciplinárne obvinený pred 25. júnom 2020 z vymoženého plnenia nič oprávnene neponechal, podľa cit. § 6 ods. 1 už žiaden iný nárok na trovy nemal.“
+  >
+  > „Pokiaľ si teda po 13. októbri 2020 vyúčtoval a ponechal sumu trov z plnenia vymoženého 14. januára 2021, uplatňoval si takisto nárok, ktorý mu podľa § 196 Ex. por. už patriť nemohol, lebo mu zanikol podľa § 6 ods. 1 zákona č. 233/2019 Z. z.“
+
 ### § 7 — Námietky proti upovedomeniu o zastavení starej exekúcie
 
 **Znenie predpisu:**
@@ -207,6 +239,11 @@ Odsek 2 ukladá exekútorovi do 30 dní predložiť námietky spolu s upovedomen
 Odsek 3 upravuje spôsoby rozhodnutia súdu: dôvodným námietkam vyhovie tak, že upovedomenie zruší; oneskorené alebo neprípustné námietky odmietne; nedôvodné zamietne. Vo všetkých prípadoch rozhoduje uznesením, ktoré doručí oprávnenému a exekútorovi. Podľa § 10 ods. 2 koná a rozhoduje vyšší súdny úradník na základe poverenia sudcu a proti jeho rozhodnutiu je prípustná sťažnosť. Zrušením upovedomenia sa stav vracia do pozície pred jeho vydaním a stará exekúcia pokračuje, ak na jej zastavenie nebol daný dôvod.
 
 Príklad: Exekútor vydá upovedomenie, hoci v posledných 18 mesiacoch vymohol 40 eur. Oprávnený podá námietky s poukazom na § 2 ods. 2 písm. f); súd im vyhovie a upovedomenie zruší.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [31D/19/2022](https://obcan.justice.sk/content/public/item/db04d44a-af34-42fe-bc50-a5a7c7c98e57) — 29. 11. 2022, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-31D-19-2022.md)
+  > „Z citovaných ustanovení tak podľa najvyššieho správneho súdu zreteľne vyplýva, že samotný zákon č. 233/2019 Z. z. počítal s možnosťou, že upovedomenie o zastavení starej exekúcie bude vydané v rozpore so zákonom. Mohlo ísť najmä o prípady, kedy exekútor vydal toto upovedomenie predčasne, teda napriek tomu, že ešte neuplynula rozhodná doba (tak aj dôvodová správa k § 7 ods. 1, Národná rada Slovenskej republiky, VII. volebné obdobie, tlač 1445). Napriek tomu citovaný zákon v žiadnom svojom ustanovení nedáva súdnemu exekútorovi právo, aby len z tohto dôvodu (vydanie upovedomenia v rozpore so zákonom) toto upovedomenie následne zrušil alebo „vzal späť“ a opätovne pokračoval v exekúcii, ako keby nebolo vydané. Naopak, z § 7 ods. 1 zákona č. 233/2019 Z. z. zreteľne vyplýva, že proti takémuto postupu sa mohol brániť oprávnený námietkami, o ktorých by podľa § 7 ods. 3 cit. zák. rozhodoval exekučný súd.“
 
 ### § 8 — Ukončenie exekučného konania
 
@@ -236,6 +273,13 @@ Odseky 5 a 6 dopĺňajú osud zabezpečenia podľa výsledku opätovného návrh
 
 Príklad: Po ukončení konania exekútor 2. marca oznámi oprávnenému ukončenie. Oprávnený 20. marca exekútorovi preukáže podanie opätovného návrhu; exekútor záložné právo nezruší. Ak súd následne vydá poverenie, účinky záložného práva zostávajú zachované.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [31D/19/2022](https://obcan.justice.sk/content/public/item/db04d44a-af34-42fe-bc50-a5a7c7c98e57) — 29. 11. 2022, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-31D-19-2022.md)
+  > „Pokiaľ však oprávnený takéto námietky nepodal, ustanovenie § 7 ods. 2 cit. zák. ukladalo súdnemu exekútorovi povinnosť (porov. slová „doručí súdu“), aby už vydané upovedomenie doručil exekučnému súdu. Ustanovenie § 8 ods. 1 druhá veta cit. zák. … potom na takéto doručenie automaticky a bezvýhradne viazalo účinky skončenia exekučného konania a nadväzujúce povinnosti zrušiť zabezpečovacie úkony (§ 8 ods. 4 zákona č. 233/ 2019 Z. z.). Zo žiadneho z citovaných ustanovení nevyplýva, že by sa nemali použiť alebo že by tam uvedené účinky nemali nastať len preto, že upovedomenie o zastavení starej exekúcie bolo vydané nesprávne.“
+- *NSS SR* [32D/11/2022](https://obcan.justice.sk/content/public/item/9e2bfbbb-5efb-4e9c-8270-f19d3577ac08) — 14. 11. 2022, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-32D-11-2022.md)
+  > „Vychádzajúc z konštatovaní uvedených v bodoch 26 a 27 vyššie disciplinárny senát uzavrel, že v tvrdeniach disciplinárne obvinenej nenašiel oporu pre jej záver o aspoň potenciálnej udržateľnosti interpretácie ustanovenia § 8 ods. 5 ZOUNEK v tom zmysle, že ho možno vykladať tak, že po vydaní „nového“ poverenia na vykonanie exekúcie (po tzv. repodaji podľa § 9 ZOUNEK) nie je potrebné vydať upovedomenie o začatí exekúcie, keďže „pôvodné“ upovedomenie o začatí exekúcie je „účinkom resp. úkonom smerujúcim k zabezpečeniu majetku“.“
+
 ### § 9 — Opätovný návrh
 
 **Znenie predpisu:**
@@ -260,6 +304,11 @@ Na opätovný návrh nadväzuje aj § 8 ods. 4 až 6 – osvedčenie podania op�
 
 Príklad: Konanie v starej exekúcii sa skončilo 1. júna. Aj keby premlčacia doba vymáhanej pohľadávky uplynula skôr, pohľadávka sa nepremlčí pred 1. júnom nasledujúceho roka; oprávnený preto podá opätovný návrh v máji a pripojí rozsudok aj upovedomenie o zastavení.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [19SVs/1/2025](https://obcan.justice.sk/content/public/item/808ced75-1669-4f45-8e80-239a03436840) — 26. 5. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-19SVs-1-2025.md)
+  > „Prehliada však ustanovenie § 9 ods. 2 zákona č. 233/2019 Z. z., podľa ktorého pohľadávka vymáhaná v starej exekúcii sa po ukončení exekučného konania podľa tohto zákona nepremlčí skôr, ako uplynie jeden rok; to platí rovnako, ak osobitný predpis umožňuje nariadiť výkon rozhodnutia do určitej doby. Uvedené ustanovenie nerozlišuje medzi verejnými a súkromnými pohľadávkami a pre všetky normuje, že sa nepremlčia skôr než jeden rok po ukončení exekučného konania. Tým sa pre oprávnených vytváral dostatočný časový priestor na to, aby znova uplatnili svoje právo vymáhať pohľadávku iným zákonom predpokladaným spôsobom.“
+
 ### § 10 — Spoločné ustanovenia
 
 **Znenie predpisu:**
@@ -277,3 +326,8 @@ Odsek 2 zveruje rozhodovanie podľa § 7 ods. 3 (o námietkach proti upovedomeni
 Z praktického hľadiska z odseku 1 vyplýva, že tam, kde zákon mlčí – napríklad pri spôsobe doručovania upovedomenia či pri postupe vymáhania paušálnych trov na základe exekučného titulu podľa § 6 ods. 3 – je potrebné vychádzať z príslušných ustanovení Exekučného poriadku.
 
 Príklad: Vyšší súdny úradník zamietne námietky oprávneného podľa § 7 ods. 3. Oprávnený proti uzneseniu podá sťažnosť; exekučné konanie sa podľa § 8 ods. 1 skončí až právoplatnosťou rozhodnutia o námietkach.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [31D/19/2022](https://obcan.justice.sk/content/public/item/db04d44a-af34-42fe-bc50-a5a7c7c98e57) — 29. 11. 2022, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-31D-19-2022.md)
+  > „Podľa § 8 ods. 1 druhej vety cit. zák. sa exekučné konanie v takom prípade končí doručením upovedomenia o zastavení starej exekúcie súdu. Vychádzajú z ustanovenia § 45 ods. 1 Ex. por., na ktorého použitie odkazoval aj § 10 ods. 1 zákona č. 233/2019 Z. z., má byť týmto súdom tzv. exekučný súd, ktorým je v prípade, že exekučný titul nevydal okresný súd, zásadne všeobecný súd povinného“

@@ -4,7 +4,7 @@
 
 ## O tomto komentári
 
-Komentár vznikol z konsolidovaného znenia zverejneného na štátnom portáli [Slov-Lex](https://www.slov-lex.sk/), ktoré bolo strojovo prevzaté a overené kontrolným súčtom. Výklad nevyužíva komerčné právne databázy a vychádza zo samotného textu zákona, jeho vnútorných väzieb a poznámok pod čiarou. **Judikatúra nie je súčasťou tejto verzie** komentára. Iné predpisy sa spomínajú len tak, ako ich uvádza samotný zákon.
+Komentár vznikol z konsolidovaného znenia zverejneného na štátnom portáli [Slov-Lex](https://www.slov-lex.sk/), ktoré bolo strojovo prevzaté a overené kontrolným súčtom. Výklad nevyužíva komerčné právne databázy a vychádza zo samotného textu zákona, jeho vnútorných väzieb a poznámok pod čiarou. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md)** komentára. Iné predpisy sa spomínajú len tak, ako ich uvádza samotný zákon.
 
 ## Základné údaje
 
