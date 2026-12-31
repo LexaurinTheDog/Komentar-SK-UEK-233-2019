@@ -64,3 +64,11 @@ Vyťažených bolo 11 judikatúrnych téz z 5 miestnych rozhodnutí.
 
 - *NSS SR* [31D/19/2022](judikatura/NSS-SR-31D-19-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/db04d44a-af34-42fe-bc50-a5a7c7c98e57)) — 29. 11. 2022, rozhodnutie, citovaná pasáž
   > „Podľa § 8 ods. 1 druhej vety cit. zák. sa exekučné konanie v takom prípade končí doručením upovedomenia o zastavení starej exekúcie súdu. Vychádzajú z ustanovenia § 45 ods. 1 Ex. por., na ktorého použitie odkazoval aj § 10 ods. 1 zákona č. 233/2019 Z. z., má byť týmto súdom tzv. exekučný súd, ktorým je v prípade, že exekučný titul nevydal okresný súd, zásadne všeobecný súd povinného“
+
+## Doplnenie k judikatúre Ústavného súdu SR
+
+**§ 2 — Zastavenie exekúcie zo zákona.** Podľa Ústavného súdu vyhlásenie konkurzu v posudzovanej veci spôsobilo zastavenie starej exekúcie už vznikom zákonného dôvodu. Exekútor upovedomením túto skutočnosť deklaroval. Na posúdenie, či mal súd ešte rozhodnúť o zmene účastníka, bolo potrebné osobitne určiť koniec exekučného konania podľa § 8. [III. ÚS 392/2022, body 18 až 20](judikatura/US-SR-III-US-392-2022.md)
+
+**§ 7 — Postúpenie pohľadávky a právo podať námietky.** Ústavný súd súhlasil so záverom, že ani platné postúpenie pohľadávky samo osebe nezmenilo osobu oprávneného v konaní. O zmene účastníka nebolo rozhodnuté. Sťažovateľka preto nemohla podať námietky proti upovedomeniu ani následnú sťažnosť. Samotné upovedomenie jej ústavná sťažnosť nenapadla, preto ho Ústavný súd nepreskúmal. [III. ÚS 392/2022, body 14 až 16, 20 a 21](judikatura/US-SR-III-US-392-2022.md)
+
+**§ 8 — Návrh doručený pred skončením konania.** Ústavný súd vytkol okresnému súdu, že stotožnil zastavenie starej exekúcie s ukončením konania. Návrh exekútora na zmenu oprávneného dostal ešte pred skončením konania a mal o ňom rozhodnúť. Toto pochybenie podľa Ústavného súdu neodôvodňovalo zrušenie napadnutého uznesenia, keďže námietky podala neoprávnená osoba. Ústavnú sťažnosť odmietol. [III. ÚS 392/2022, body 17 až 20](judikatura/US-SR-III-US-392-2022.md)
