@@ -80,6 +80,14 @@ Príklad: V starej exekúcii z roku 2014 exekútor za posledných 18 mesiacov vy
 - *NSS SR* [32D/7/2022](https://obcan.justice.sk/content/public/item/6fd79ebc-7772-4e6b-8824-e3e44e52a0d5) — 26. 10. 2022, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-32D-7-2022.md)
   > „Disciplinárny senát ďalej vyhodnotil skutočnosť, že disciplinárne obvinený vydal dňa 17. júna 2020 upovedomenie o zastavení starej exekúcie a výzvu na úhradu trov starej exekúcie sp. zn. EX 890/2000 hoci v tom čase ešte neuplynula rozhodná doba, ako postup rozporný s ustanovením § 2 ods. 1 písm. a) ZOUNEK.“
 
+<a name="jud-sk-us-392-2022-2"></a>
+
+**Zastavenie exekúcie zo zákona.** Podľa Ústavného súdu vyhlásenie konkurzu v posudzovanej veci spôsobilo zastavenie starej exekúcie už vznikom zákonného dôvodu. Exekútor upovedomením túto skutočnosť deklaroval. Na posúdenie, či mal súd ešte rozhodnúť o zmene účastníka, bolo potrebné osobitne určiť koniec exekučného konania podľa § 8.
+
+> „Zákon č. 233/2019 Z. z. mení procesnú situáciu tak, že pri niektorých dôvodoch na zastavenie exekúcie (§ 2 ods. 1 zákona č. 233/2019 Z. z.) priznáva niektorým skutkovým okolnostiam odôvodňujúcim zastavenie starej exekúcie účinky priamo zákon.“
+
+*ÚS SR, uznesenie z 30. 6. 2022, [III. ÚS 392/2022](judikatura/US-SR-III-US-392-2022.md), body 18 až 20.*
+
 ### § 3 — Rozhodná doba
 
 **Znenie predpisu:**
@@ -245,6 +253,14 @@ Príklad: Exekútor vydá upovedomenie, hoci v posledných 18 mesiacoch vymohol 
 - *NSS SR* [31D/19/2022](https://obcan.justice.sk/content/public/item/db04d44a-af34-42fe-bc50-a5a7c7c98e57) — 29. 11. 2022, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-31D-19-2022.md)
   > „Z citovaných ustanovení tak podľa najvyššieho správneho súdu zreteľne vyplýva, že samotný zákon č. 233/2019 Z. z. počítal s možnosťou, že upovedomenie o zastavení starej exekúcie bude vydané v rozpore so zákonom. Mohlo ísť najmä o prípady, kedy exekútor vydal toto upovedomenie predčasne, teda napriek tomu, že ešte neuplynula rozhodná doba (tak aj dôvodová správa k § 7 ods. 1, Národná rada Slovenskej republiky, VII. volebné obdobie, tlač 1445). Napriek tomu citovaný zákon v žiadnom svojom ustanovení nedáva súdnemu exekútorovi právo, aby len z tohto dôvodu (vydanie upovedomenia v rozpore so zákonom) toto upovedomenie následne zrušil alebo „vzal späť“ a opätovne pokračoval v exekúcii, ako keby nebolo vydané. Naopak, z § 7 ods. 1 zákona č. 233/2019 Z. z. zreteľne vyplýva, že proti takémuto postupu sa mohol brániť oprávnený námietkami, o ktorých by podľa § 7 ods. 3 cit. zák. rozhodoval exekučný súd.“
 
+<a name="jud-sk-us-392-2022-7"></a>
+
+**Postúpenie pohľadávky a právo podať námietky.** Ústavný súd súhlasil so záverom, že ani platné postúpenie pohľadávky samo osebe nezmenilo osobu oprávneného v konaní. O zmene účastníka nebolo rozhodnuté. Sťažovateľka preto nemohla podať námietky proti upovedomeniu ani následnú sťažnosť. Samotné upovedomenie jej ústavná sťažnosť nenapadla, preto ho Ústavný súd nepreskúmal.
+
+> „sťažovateľka sa napriek postúpeniu pohľadávky (hoc platnému) nestala účastníkom exekučného konania (oprávneným), a nebola preto oprávnená na podanie námietok ani následnej sťažnosti.“
+
+*ÚS SR, uznesenie z 30. 6. 2022, [III. ÚS 392/2022](judikatura/US-SR-III-US-392-2022.md), body 14 až 16, 20 a 21.*
+
 ### § 8 — Ukončenie exekučného konania
 
 **Znenie predpisu:**
@@ -279,6 +295,14 @@ Príklad: Po ukončení konania exekútor 2. marca oznámi oprávnenému ukonče
   > „Pokiaľ však oprávnený takéto námietky nepodal, ustanovenie § 7 ods. 2 cit. zák. ukladalo súdnemu exekútorovi povinnosť (porov. slová „doručí súdu“), aby už vydané upovedomenie doručil exekučnému súdu. Ustanovenie § 8 ods. 1 druhá veta cit. zák. … potom na takéto doručenie automaticky a bezvýhradne viazalo účinky skončenia exekučného konania a nadväzujúce povinnosti zrušiť zabezpečovacie úkony (§ 8 ods. 4 zákona č. 233/ 2019 Z. z.). Zo žiadneho z citovaných ustanovení nevyplýva, že by sa nemali použiť alebo že by tam uvedené účinky nemali nastať len preto, že upovedomenie o zastavení starej exekúcie bolo vydané nesprávne.“
 - *NSS SR* [32D/11/2022](https://obcan.justice.sk/content/public/item/9e2bfbbb-5efb-4e9c-8270-f19d3577ac08) — 14. 11. 2022, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-32D-11-2022.md)
   > „Vychádzajúc z konštatovaní uvedených v bodoch 26 a 27 vyššie disciplinárny senát uzavrel, že v tvrdeniach disciplinárne obvinenej nenašiel oporu pre jej záver o aspoň potenciálnej udržateľnosti interpretácie ustanovenia § 8 ods. 5 ZOUNEK v tom zmysle, že ho možno vykladať tak, že po vydaní „nového“ poverenia na vykonanie exekúcie (po tzv. repodaji podľa § 9 ZOUNEK) nie je potrebné vydať upovedomenie o začatí exekúcie, keďže „pôvodné“ upovedomenie o začatí exekúcie je „účinkom resp. úkonom smerujúcim k zabezpečeniu majetku“.“
+
+<a name="jud-sk-us-392-2022-8"></a>
+
+**Návrh doručený pred skončením konania.** Ústavný súd vytkol okresnému súdu, že stotožnil zastavenie starej exekúcie s ukončením konania. Návrh exekútora na zmenu oprávneného dostal ešte pred skončením konania a mal o ňom rozhodnúť. Toto pochybenie podľa Ústavného súdu neodôvodňovalo zrušenie napadnutého uznesenia, keďže námietky podala neoprávnená osoba. Ústavnú sťažnosť odmietol.
+
+> „Ak preto v čase pred ukončením exekučného konania bol súdu doručený návrh súdneho exekútora na pripustenie zmeny účastníka exekučného konania, okresný súd bol povinný o takom návrhu rozhodnúť.“
+
+*ÚS SR, uznesenie z 30. 6. 2022, [III. ÚS 392/2022](judikatura/US-SR-III-US-392-2022.md), body 17 až 20.*
 
 ### § 9 — Opätovný návrh
 
